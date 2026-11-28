@@ -155,11 +155,36 @@ Testing incorporates mocked AI services and lightweight FFmpeg media fixtures, a
 
 ## Project Screenshots
 
-Application screenshots and workflow demonstrations will be added to this section.
+The screens below follow one project from the first idea to a finished video, in the order the studio works through it.
+
+| | |
+|:---:|:---:|
+| ![Projects dashboard](docs/screenshots/01-projects-dashboard.png) | ![Script editor](docs/screenshots/02-script-editor.png) |
+| **1. Projects dashboard:** every video project with its type (Ramayan katha or bhajan Short), format and current stage. | **2. Hindi script:** the AI drafts a Devanagari script from the topic, and the editor reviews and approves it. |
+| ![Scene editor](docs/screenshots/03-scene-editor.png) | ![Narration and music](docs/screenshots/04-narration-music.png) |
+| **3. Scenes and visual prompts:** the approved script is split into scenes, each with a prompt for its image or clip. | **4. Narration and music:** voice-over or a licensed music track is added, with the source and licence recorded. |
+| ![Timing editor](docs/screenshots/05-timing-editor.png) | ![Assets and crop](docs/screenshots/06-assets-crop.png) |
+| **5. Scene timing:** scene lengths are set from the audio itself and can be adjusted by hand. | **6. Visual assets:** images and clips are attached to each scene and cropped to 9:16 or 16:9. |
+| ![Render and review](docs/screenshots/07-render-review.png) | ![Publish to YouTube](docs/screenshots/08-publish.png) |
+| **7. Render and review:** FFmpeg builds the final video with burned-in Hindi subtitles for a last check. | **8. Publish:** the approved video goes to YouTube as a private draft, ready to schedule. |
+
+> Nothing that costs money (image or clip generation) and nothing public (publishing) happens until it is approved on screen.
 
 ## Video Demonstration
 
-A demonstration of the complete AI-powered video production workflow will be provided here.
+### Application walkthrough
+
+A full run through the studio: creating a project, approving the script, adding audio, timing the scenes, rendering and reviewing the result.
+
+<!-- Paste the uploaded video link on the line below -->
+https://github.com/USER/REPO/assets/VIDEO-ID
+
+### Sample output: bhajan Short
+
+A 9:16 devotional bhajan Short made entirely in the studio, with lyrics shown on screen.
+
+<!-- Paste the uploaded video link on the line below -->
+https://github.com/USER/REPO/assets/VIDEO-ID
 
 ## Project Scope
 
