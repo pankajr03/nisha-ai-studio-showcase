@@ -155,18 +155,20 @@ Testing incorporates mocked AI services and lightweight FFmpeg media fixtures, a
 
 ## Project Screenshots
 
-The screens below follow one project from the first idea to a finished video, in the order the studio works through it.
+The screens below follow one bhajan Short from the first idea to a finished video, in the order the studio works through it.
 
 | | |
 |:---:|:---:|
-| ![Projects dashboard](docs/screenshots/01-projects-dashboard.png) | ![Script editor](docs/screenshots/02-script-editor.png) |
-| **1. Projects dashboard:** every video project with its type (Ramayan katha or bhajan Short), format and current stage. | **2. Hindi script:** the AI drafts a Devanagari script from the topic, and the editor reviews and approves it. |
-| ![Scene editor](docs/screenshots/03-scene-editor.png) | ![Narration and music](docs/screenshots/04-narration-music.png) |
-| **3. Scenes and visual prompts:** the approved script is split into scenes, each with a prompt for its image or clip. | **4. Narration and music:** voice-over or a licensed music track is added, with the source and licence recorded. |
-| ![Timing editor](docs/screenshots/05-timing-editor.png) | ![Assets and crop](docs/screenshots/06-assets-crop.png) |
-| **5. Scene timing:** scene lengths are set from the audio itself and can be adjusted by hand. | **6. Visual assets:** images and clips are attached to each scene and cropped to 9:16 or 16:9. |
-| ![Render and review](docs/screenshots/07-render-review.png) | ![Publish to YouTube](docs/screenshots/08-publish.png) |
-| **7. Render and review:** FFmpeg builds the final video with burned-in Hindi subtitles for a last check. | **8. Publish:** the approved video goes to YouTube as a private draft, ready to schedule. |
+| ![Projects dashboard](docs/screenshots/01-projects-dashboard.png) | ![Project workflow](docs/screenshots/02-project-workflow.png) |
+| **1. Projects dashboard:** every video is a project, with its type, format, status and the month's AI spend against a budget. | **2. Guided workflow:** each project moves Draft → script → audio → timing → visuals → render → approved. |
+| ![Lyrics and Suno prompt](docs/screenshots/03-lyrics-suno-prompt.png) | ![Song timing](docs/screenshots/04-song-timing.png) |
+| **3. Lyrics and song prompt:** Hindi lyrics, typed or AI-written, with originality checks and a ready-to-paste Suno song prompt. | **4. Automatic timing:** the song is transcribed and each lyric line is timed to the singing, with manual correction. |
+| ![Scene visuals](docs/screenshots/05-scene-visuals.png) | ![Render and quality checks](docs/screenshots/06-render-quality-checks.png) |
+| **5. AI scene pictures:** one image per lyric line, with characters kept consistent across every scene. | **6. Render and quality checks:** FFmpeg renders the 1080×1920 Short with Hindi lyrics, then checks codecs, loudness, length and black frames. |
+| ![YouTube details](docs/screenshots/07-youtube-details.png) | ![Character library](docs/screenshots/08-character-library.png) |
+| **7. Ready for YouTube:** title, description, tags, AI disclosure and a Hindi thumbnail, uploaded only as a private draft after approval. | **8. Character library:** standard looks for Ram, Sita, Hanuman, Shabari and others, reused in every AI picture. |
+| ![Channel analytics](docs/screenshots/09-channel-analytics.png) | ![Audit log](docs/screenshots/10-audit-log.png) |
+| **9. Channel analytics:** YouTube Studio data turned into a weekly plan and recommendations. | **10. Audit log:** every approval, paid request and upload is recorded in a tamper-evident log. |
 
 > Nothing that costs money (image or clip generation) and nothing public (publishing) happens until it is approved on screen.
 
@@ -174,7 +176,7 @@ The screens below follow one project from the first idea to a finished video, in
 
 ### Application walkthrough
 
-A full run through the studio: creating a project, approving the script, adding audio, timing the scenes, rendering and reviewing the result.
+A full run through the studio for one bhajan Short: lyrics and song prompt, automatic timing, AI scene pictures, render and quality checks, YouTube details, then the character library, channel analytics and audit log.
 
 <!-- Paste the uploaded video link on the line below -->
 https://github.com/USER/REPO/assets/VIDEO-ID
@@ -185,6 +187,14 @@ A 9:16 devotional bhajan Short made entirely in the studio, with lyrics shown on
 
 <!-- Paste the uploaded video link on the line below -->
 https://github.com/USER/REPO/assets/VIDEO-ID
+
+**Workflow shown in the demo**
+
+```
+Topic → Hindi script → Scenes & visual prompts → Approval → Narration / Music
+      → Images / Clips → Timing from audio → Render → Review → YouTube draft
+```
+
 
 ## Project Scope
 
