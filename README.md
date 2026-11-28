@@ -174,18 +174,6 @@ The screens below follow one bhajan Short from the first idea to a finished vide
 
 ## Video Demonstration
 
-### Application walkthrough
-
-A full run through the studio for one bhajan Short: lyrics and song prompt, automatic timing, AI scene pictures, render and quality checks, YouTube details, then the character library, channel analytics and audit log.
-
-<!-- Paste the uploaded video link on the line below -->
-https://github.com/user-attachments/assets/SAMPLE-SHORT-VIDEO-ID
-
-
-
-
-
-
 ### Sample output: bhajan Short
 
 A 9:16 devotional bhajan Short made entirely in the studio, with lyrics shown on screen.
