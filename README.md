@@ -179,6 +179,7 @@ The screens below follow one bhajan Short from the first idea to a finished vide
 A full run through the studio for one bhajan Short: lyrics and song prompt, automatic timing, AI scene pictures, render and quality checks, YouTube details, then the character library, channel analytics and audit log.
 
 <!-- Paste the uploaded video link on the line below -->
+https://github.com/user-attachments/assets/SAMPLE-SHORT-VIDEO-ID
 
 
 
