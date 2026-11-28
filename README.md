@@ -1,1 +1,184 @@
-# nisha-ai-studio-showcase
+# Nisha AI Studio
+
+### AI-Powered End-to-End Video Production & YouTube Automation Platform
+
+## Project Overview
+
+Nisha AI Studio is a custom-built, AI-powered video production application that automates the complete process of creating Hindi devotional YouTube content — from an initial topic to a fully rendered video and private YouTube upload.
+
+The platform integrates generative AI, automated media processing, intelligent scene management, audio synchronization and YouTube APIs into a unified production workflow.
+
+Designed as a single-user, local-first application, it runs on Windows without requiring cloud hosting.
+
+## Project Objectives
+
+- Automate repetitive video production tasks.
+- Reduce manual scripting and video editing efforts.
+- Integrate multiple AI providers into a single application.
+- Maintain human control over content quality and AI expenditure.
+- Streamline YouTube content creation and upload.
+- Support Hindi-language content production.
+
+## Key Features
+
+### 1. AI-Powered Content Generation
+
+- Automated Hindi script generation.
+- AI-generated devotional lyrics.
+- Intelligent scene segmentation.
+- Automated visual prompt generation.
+- Script review and approval workflow.
+
+### 2. AI Image & Video Generation
+
+- OpenAI image generation integration.
+- Google Gemini and Veo video generation integration.
+- Scene-based media asset management.
+- User approval before paid AI generation.
+- Configurable daily and monthly AI usage limits.
+
+### 3. Intelligent Audio Processing
+
+- Narration-driven video production.
+- Music-driven devotional video production.
+- Automated audio transcription.
+- Audio-based scene timing.
+- Synchronization of visual assets with audio.
+- Hindi subtitles and on-screen lyrics.
+
+### 4. Automated Video Rendering
+
+- FFmpeg-based video processing pipeline.
+- Automated scene assembly.
+- Image and video clip integration.
+- Aspect ratio management and media cropping.
+- Devanagari subtitle rendering.
+- Full HD video output.
+
+Supported video formats:
+
+| Format | Resolution |
+|---|---|
+| YouTube Shorts | 1080 × 1920 |
+| YouTube Long Videos | 1920 × 1080 |
+
+### 5. YouTube Integration
+
+- Google OAuth 2.0 authentication for YouTube.
+- Automated private video uploads.
+- YouTube playlist integration.
+- YouTube Analytics API integration.
+- Human-controlled review and publishing workflow.
+
+### 6. Workflow & Project Management
+
+The application implements a server-validated state machine to manage each stage of video production.
+
+Project lifecycle:
+
+**Draft → Script Ready → Script Approved → Audio Ready → Timed → Assets Ready → Rendering → Rendered → Approved**
+
+This architecture enforces valid workflow transitions and prevents premature execution of production stages.
+
+## Application Workflow
+
+1. Enter a video topic.
+2. Generate a Hindi script using AI.
+3. Generate scenes and visual prompts.
+4. Review and approve the content.
+5. Prepare narration or music.
+6. Generate images and video clips.
+7. Calculate scene timing from audio.
+8. Render the final video using FFmpeg.
+9. Review and approve the rendered video.
+10. Upload the video privately to YouTube.
+
+## Technology Stack
+
+| Layer | Technologies |
+|---|---|
+| Frontend | React 18, TypeScript, Vite, React Query |
+| Backend | Python 3.13, FastAPI |
+| Database | SQLite, SQLModel |
+| API Architecture | REST APIs |
+| Artificial Intelligence | OpenAI, Google Gemini, Veo |
+| Media Processing | FFmpeg, libass |
+| Background Processing | In-process job worker |
+| Authentication | Google OAuth 2.0 for YouTube |
+| External Integrations | YouTube Data API, YouTube Analytics API |
+| Automated Testing | Pytest |
+| Deployment | Local-first Windows application |
+
+## System Architecture
+
+The application follows a modular architecture with separation between the frontend, backend, AI integrations, media processing and persistent storage.
+
+- **Presentation Layer:** React and TypeScript-based user interface.
+- **Application Layer:** FastAPI REST endpoints and business logic.
+- **Workflow Engine:** Server-side project lifecycle and state management.
+- **AI Integration Layer:** Script, lyrics, transcription, image and video generation.
+- **Media Processing Engine:** Audio synchronization, subtitle generation and video rendering.
+- **Background Processing:** Execution of long-running production tasks.
+- **Data Layer:** Persistent project information and local media storage.
+- **Publishing Layer:** YouTube API integration.
+
+## Cost Control & Human Oversight
+
+The application incorporates safeguards for managing AI usage and maintaining content quality.
+
+- Configurable monthly AI expenditure limits.
+- Daily image generation limits.
+- Daily video clip generation limits.
+- Mandatory approval before paid media generation.
+- Human review before publishing.
+- Feature-specific API credential validation.
+- Environment-based credential management.
+
+## Technical Highlights
+
+- Multi-provider generative AI integration.
+- End-to-end multimedia production automation.
+- Server-enforced workflow state machine.
+- Background processing of long-running tasks.
+- Audio-driven video timeline generation.
+- Automated FFmpeg rendering pipeline.
+- Hindi-language and Unicode subtitle support.
+- Third-party OAuth and API integration.
+- Local-first application architecture.
+- Configurable AI expenditure management.
+
+## Testing & Quality Assurance
+
+The project includes automated backend tests using Pytest.
+
+Testing incorporates mocked AI services and lightweight FFmpeg media fixtures, allowing functionality to be validated without consuming paid AI API credits or uploading videos to YouTube.
+
+## Project Screenshots
+
+Application screenshots and workflow demonstrations will be added to this section.
+
+## Video Demonstration
+
+A demonstration of the complete AI-powered video production workflow will be provided here.
+
+## Project Scope
+
+This project demonstrates practical experience in:
+
+- Full-stack application development.
+- Generative AI application development.
+- AI workflow orchestration.
+- Business process automation.
+- Multimedia processing.
+- REST API development.
+- Third-party API integration.
+- Software architecture and workflow design.
+- Automated testing.
+
+## Source Code & Confidentiality
+
+This repository serves as a technical project showcase and contains documentation and demonstration materials only.
+
+The application source code is maintained in a separate private repository and is not publicly distributed.
+
+Live application demonstrations can be provided upon request.
